@@ -23,6 +23,7 @@
             <a href="#ingredients">Ингредиенты</a>
             <a href="#my-recipes">Мои рецепты</a>
             <a href="#tasks">Список задач</a>
+            <a href="#contacts">Контакты</a>
             <a href="#feedback">Обратная связь</a>
             <a href="/about">О себе</a>
         </nav>
@@ -151,6 +152,37 @@
                     <ul id="tasks-list" class="tasks-list"></ul>
                 </section>
 
+                <section id="contacts">
+                    <h2>Контакты</h2>
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div class="field">
+                            <label for="contact-name">Имя</label>
+                            <input type="text" id="contact-name" autocomplete="off">
+                        </div>
+                        <div class="field">
+                            <label for="contact-phone">Телефон</label>
+                            <input type="tel" id="contact-phone" autocomplete="off">
+                        </div>
+                        <div class="field">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" autocomplete="off">
+                        </div>
+                        <div class="contact-actions">
+                            <button type="submit" id="contact-submit" class="control-btn">Добавить контакт</button>
+                            <button type="button" id="contact-cancel" class="control-btn hidden">Отмена</button>
+                        </div>
+                    </form>
+                    <label for="contact-search" class="visually-hidden">Поиск контактов</label>
+                    <input type="search" id="contact-search" class="contact-search" placeholder="Поиск по имени, телефону или email" autocomplete="off">
+                    <p id="contacts-status" class="recipes-status" role="status"></p>
+                    <ul id="contacts-list" class="contacts-list"></ul>
+                    <div class="pager">
+                        <button type="button" id="contacts-prev" class="control-btn">← Назад</button>
+                        <span id="contacts-page"></span>
+                        <button type="button" id="contacts-next" class="control-btn">Вперёд →</button>
+                    </div>
+                </section>
+
             </div>
 
             <aside id="feedback">
@@ -175,6 +207,8 @@
         <p>&copy; 2026 Постовалов</p>
     </footer>
 
-    <script src="/reg-sw.js"></script>
+	<script src="/reg-sw.js"></script>
+	
+    <script src="/script.js"></script>
 </body>
 </html>

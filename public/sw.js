@@ -1,4 +1,4 @@
-const CACHE_NAME = "recipe-blog-v1";
+const CACHE_NAME = "recipe-blog-v2";
 const STATIC_ASSETS = [
     "/",
     "/about",
